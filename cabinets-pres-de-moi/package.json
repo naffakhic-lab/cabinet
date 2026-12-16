@@ -1,0 +1,9 @@
+{
+  "name": "cabinets-pres-de-moi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Application « Cabinets près de moi » (Netlify + Functions + Blobs)",
+  "engines": { "node": ">=18" },
+  "dependencies": { "@netlify/blobs": "^10.4.0" }
+}

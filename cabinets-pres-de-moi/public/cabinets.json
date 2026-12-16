@@ -1,0 +1,54 @@
+{
+  "cabs": [
+    {
+      "id": "c1",
+      "nom": "Chaima",
+      "spec": "Kinésithérapeute",
+      "lat": 36.808804,
+      "lng": 10.086641,
+      "tel": "22568584",
+      "adr": "Rue Ibn Abi Dhiaf, Manouba",
+      "photo": ""
+    },
+    {
+      "id": "c2",
+      "nom": "Alibeji",
+      "spec": "Infirmier",
+      "lat": 36.812293,
+      "lng": 10.085907,
+      "tel": "58468558",
+      "adr": "Rue Ibn Abi Salem, Cité Ettahrir",
+      "photo": ""
+    },
+    {
+      "id": "c3",
+      "nom": "Feten",
+      "spec": "Infirmier",
+      "lat": 36.812976,
+      "lng": 10.087604,
+      "tel": "85256854",
+      "adr": "Rue Ibn Abi Ali, Manouba",
+      "photo": ""
+    },
+    {
+      "id": "c4",
+      "nom": "Mouhib",
+      "spec": "Kinésithérapeute",
+      "lat": 36.814041,
+      "lng": 10.090984,
+      "tel": "22568887",
+      "adr": "Rue Hattab, Manouba",
+      "photo": ""
+    },
+    {
+      "id": "c5",
+      "nom": "Chaima",
+      "spec": "Opticien",
+      "lat": 36.814041,
+      "lng": 10.090975,
+      "tel": "33601022",
+      "adr": "Rue Ibn Fehim, Manouba",
+      "photo": ""
+    }
+  ]
+}
